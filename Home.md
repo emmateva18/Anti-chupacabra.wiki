@@ -3,14 +3,12 @@
 ## <i> Anti-chupacabra </i>
 ***
 
-### Table of contents:
-1. [About](https://github.com/emmateva18/Anti-chupacabra/wiki/1.-About)
-    - Team
-    - Summary of the application
-2. [Technical Overview](https://github.com/emmateva18/Anti-chupacabra/wiki/2.-Technical-Overview)
-	- General concept
-	- Functions overview
-	- Quality Assurance and Testing
-	- Blockschemes
-3. [Conclusion](https://github.com/emmateva18/Anti-chupacabra/wiki/3.-Conclusion)
-4. [QA Documentation](https://github.com/emmateva18/Anti-chupacabra/wiki/QA-Documentation)
+### Съдържание:
+1. [Заглавна страница](https://github.com/emmateva18/Anti-chupacabra/wiki/1.-About)
+    - За отбора
+    - Главна концепция на проекта
+2. [Технически конспект](https://github.com/emmateva18/Anti-chupacabra/wiki/2.-Technical-Overview)
+	- Функции
+	- Тестване на проекта (QA)
+	- Блоксхеми
+3. [Заключение](https://github.com/emmateva18/Anti-chupacabra/wiki/3.-Conclusion)
