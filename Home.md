@@ -11,4 +11,4 @@
     - Functions overview
     - Used technologies
     - Blockschemes
-3. [Conclusion](https://github.com/emmateva18/Anti-chupacabra/wiki/3.-Conclusion)
+    - Conclusion
