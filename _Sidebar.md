@@ -6,3 +6,4 @@
   * Functions overview
   * Used technologies
   * Blockschemes
+  * Conclusion
