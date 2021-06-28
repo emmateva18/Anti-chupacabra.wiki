@@ -7,6 +7,7 @@
 1. [About](https://github.com/emmateva18/Anti-chupacabra/wiki/1.-About)
     - Team
     - Summary of the application
+    - Future ideas
 2. [Technical Overview](https://github.com/emmateva18/Anti-chupacabra/wiki/2.-Technical-Overview)
     - Functions overview
     - Used technologies
